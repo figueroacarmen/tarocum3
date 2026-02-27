@@ -1,0 +1,75 @@
+
+body {
+	background-image: url("img/tc2.png.jpg");
+	background-size: 94%;
+	background-position: center;
+	background-repeat: no-repeat;
+    background-color: #000;
+	color: #000;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 1rem;
+	font-family: system-ui, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	text-align: center;
+}
+
+h1{
+	font-size: 5rem;
+	letter-spacing: 0.02em;
+	margin: 1rem;
+}
+
+img{
+		max-width: 20%;
+		height: auto;
+		display: block;
+		margin-top: 0.5rem;
+}
+
+/* Imagen grande utilizada en pilin.html */
+.hero-img{
+	display: block;
+	margin: 1rem auto 1.25rem;
+	width: auto;
+	max-width: 95vw;
+	max-height: 80vh;
+	height: auto;
+	object-fit: contain;
+}
+
+.btn-wrap{ width:100%; display:flex; justify-content:center; }
+
+.pilin-btn{
+	background: #d32f2f;
+	color: #fff;
+	border: none;
+	padding: 0.6rem 1.2rem;
+	font-size: 1.05rem;
+	border-radius: 8px;
+	cursor: pointer;
+	box-shadow: 0 6px 14px rgba(0,0,0,0.45);
+	transition: transform 120ms ease, box-shadow 120ms ease;
+}
+.pilin-btn{ display: inline-block; text-decoration: none; }
+.pilin-btn:hover{ transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.5); }
+.pilin-btn:active{ transform: translateY(0); }
+
+/* Responsive: móvil */
+@media (max-width: 480px) {
+	body{ gap: 0.6rem; padding: 0.5rem; }
+	h1{ font-size: 2.0rem; margin: 0.5rem; }
+	img{ max-width: 40%; }
+	.hero-img{ max-width: 95vw; max-height: 45vh; margin-top: 0.75rem; }
+	.pilin-btn{ padding: 0.45rem 0.9rem; font-size: 0.98rem; border-radius: 6px; }
+	.btn-wrap{ padding-bottom: 0.75rem; }
+}
+
+/* Responsive: tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+	h1{ font-size: 2.8rem; }
+	img{ max-width: 30%; }
+	.hero-img{ max-width: 90vw; max-height: 60vh; }
+	.pilin-btn{ padding: 0.55rem 1rem; font-size: 1rem; }
+}
